@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Nuestro Año y 3 Meses ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section class="hero">
+        <h1>Feliz San Valentín Mi Amor ❤️</h1>
+        <h2>1 Año y 3 Meses Juntos</h2>
+        <p>Gracias por estos 15 meses llenos de amor, risas y momentos inolvidables.</p>
+
+        <button onclick="toggleMusic()" id="musicBtn">
+            🎵 Reproducir Nuestra Canción
+        </button>
+    </section>
+
+    <section class="gallery">
+
+        <div class="card">
+            <img src="img/ima9.jpeg" alt="">
+            <div class="note">Nuestro primer mes juntos ❤️</div>
+        </div>
+
+        <div class="card">
+            <img src="img/ima11.jpeg" alt="">
+            <div class="note">El mejor cumpleaños 🎂</div>
+        </div>
+
+        <div class="card">
+            <img src="img/ima8.jpeg" alt="">
+            <div class="note">Nuestra primera salida especial ✨</div>
+        </div>
+
+        <div class="card">
+            <img src="img/ima3.jpeg" alt="">
+            <div class="note">Risas que nunca olvidaré 😂</div>
+        </div>
+
+        <div class="card">
+            <img src="img/ima13.jpeg" alt="">
+            <div class="note">Un día perfecto contigo 💕</div>
+        </div>
+
+        <div class="card">
+            <img src="img/ima19.jpeg" alt="">
+            <div class="note">Nuestra segunda navidad 🥂</div>
+        </div>
+
+        <div class="card">
+            <img src="img/ima22.jpeg" alt="">
+            <div class="note">Un viaje inolvidable ✈️</div>
+        </div>
+
+        <div class="card">
+            <img src="img/ima23.jpeg" alt="">
+            <div class="note">Momentos simples pero perfectos 🌅</div>
+        </div>
+
+        <div class="card">
+            <img src="img/ima21.jpeg" alt="">
+            <div class="note">Siempre apoyándonos 🤝</div>
+        </div>
+
+        <div class="card">
+            <img src="img/ima12.jpeg" alt="">
+            <div class="note">Más recuerdos hermosos 📸</div>
+        </div>
+
+        <div class="card">
+            <img src="img/ima6.jpeg" alt="">
+            <div class="note">Otro mes lleno de amor 💖</div>
+        </div>
+
+        <div class="card">
+            <img src="img/ima15.jpeg" alt="">
+            <div class="note">me encanto esa sorpresa ❤️‍🔥</div>
+        </div>
+
+        <div class="card">
+            <img src="img/ima7.jpeg" alt="">
+            <div class="note">Una foto que me encanta 🌹</div>
+        </div>
+
+        <div class="card">
+            <img src="img/ima10.jpeg" alt="">
+            <div class="note">es que en verdad estas preciosa 💘</div>
+        </div>
+
+        <div class="card">
+            <img src="img/ima27.jpeg" alt="">
+            <div class="note">1 Año y 3 Meses contigo, mi todo 💍</div>
+        </div>
+
+    </section>
+
+    <!-- AUDIO LOCAL -->
+    <audio id="music" preload="auto">
+        <source src="cancion.mp3" type="audio/mpeg">
+        Tu navegador no soporta audio HTML5.
+    </audio>
+
+<script>
+function toggleMusic(){
+    let music = document.getElementById("music");
+    let btn = document.getElementById("musicBtn");
+
+    if(music.paused){
+        music.play().catch(error => {
+            console.log("Error al reproducir:", error);
+        });
+        btn.innerHTML = "⏸️ Pausar Música";
+    } else {
+        music.pause();
+        btn.innerHTML = "🎵 Reproducir Nuestra Canción";
+    }
+}
+</script>
+
+</body>
+</html>
